@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="www.linkedin.com/in/moaad-daoudi-ba6927329" target="_blank">
+  <a href="https://www.linkedin.com/in/moaad-daoudi-ba6927329" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:moaaddaoudi763@gmail.com">
@@ -20,13 +20,13 @@
 **Full-Stack AI & Data Engineer** focused on building production-ready multimodal intelligent systems and scalable architectures.
 
 🧠 **AI Engineering:**
-Machine Learning (Pandas, Numpy, Matplotlib, Scikit-Learn) | Deep Learning (PyTorch, TensorFlow, Keras) | NLP | RAG pipelines | Multimodal Models | Generative AI
+Machine Learning (Pandas, NumPy, Matplotlib, Scikit-Learn) | Deep Learning (PyTorch, TensorFlow, Keras) | NLP & OCR | AI Agents (LangGraph, LangChain) | Hybrid RAG | Multimodal Models | Generative AI
 
 ⚡ **Data Engineering:**
-Medallion Lakehouses | Apache Airflow | Apache Hadoop | ETL Pipelines | Power BI | Vector DBs (Qdrant, FAISS, ChromaDB)
+Medallion Lakehouses | Apache Airflow | Apache Hadoop | ETL Pipelines | Celery | Power BI | Vector DBs (pgvector, Qdrant, FAISS, ChromaDB)
 
 💻 **Full-Stack Engineering:**
-Frameworks Web | FastAPI | Spring Boot | REST APIs & WebSockets | Databases | System Design | Microservices Architecture | Docker
+FastAPI | Spring Boot | React & Next.js | Three.js | REST APIs & WebSockets | Databases | System Design | Microservices | Docker & Kubernetes
 
 🚀 **What I build:**
 End-to-end intelligent applications — from model training, quantization, and speech/vision pipelines to full-stack production deployments.
@@ -37,7 +37,7 @@ Turn AI research into practical, scalable, and impactful software solutions.
 🎯 **Professional Snapshot:**
 - 🎓 **Education:** State Engineering Degree in Digital Transformation & AI @ **ENSA Al Hoceima** (2022 – Present).
 - 💼 **Experience:**
-  - **AI & Software Engineer Intern** @ Ibhar Network *(VLMs, Hybrid RAG with Qdrant, Next.js, FastAPI)*.
+  - **AI & Data Engineer Intern** @ Ibhar Network *(Multi-dataset fine-tuning, 4-bit VLMs, Hybrid RAG with Qdrant, Next.js, FastAPI, Redis)*.
   - **Full-Stack Developer Intern** @ EHC *(React, Spring Boot, WebSockets)*.
 - 📜 **Certification:** Microsoft Certified: Designing and Implementing Multi-Agent AI Solutions (**AI-500**).
 - 📍 **Status:** Actively seeking a 4-to-6 month **End-of-Studies Internship (PFE)** in **Data & AI / Full-Stack AI Engineering**.
@@ -56,15 +56,22 @@ Turn AI research into practical, scalable, and impactful software solutions.
       <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" alt="TensorFlow" />
       <img src="https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white" alt="Keras" />
       <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white" alt="Scikit-Learn" />
+      <img src="https://img.shields.io/badge/XGBoost-189FDD?style=flat-square&logo=python&logoColor=white" alt="XGBoost" />
+      <img src="https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white" alt="MLflow" />
       <br/><br/>
       <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face" />
       <img src="https://img.shields.io/badge/Transformers-yellow?style=flat-square&logo=huggingface&logoColor=black" alt="Transformers" />
+      <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangGraph" />
       <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangChain" />
+      <img src="https://img.shields.io/badge/AI_Agents-0EA5E9?style=flat-square&logo=openai&logoColor=white" alt="AI Agents" />
+      <img src="https://img.shields.io/badge/Hybrid_RAG-10B981?style=flat-square&logo=databricks&logoColor=white" alt="Hybrid RAG" />
       <img src="https://img.shields.io/badge/PEFT_%2F_QLoRA-8A2BE2?style=flat-square&logo=openai&logoColor=white" alt="Fine-Tuning" />
+      <img src="https://img.shields.io/badge/OCR-2563EB?style=flat-square&logo=opencv&logoColor=white" alt="OCR" />
       <br/><br/>
       <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" />
       <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" />
       <img src="https://img.shields.io/badge/Matplotlib-11557c?style=flat-square&logo=python&logoColor=white" alt="Matplotlib" />
+      <img src="https://img.shields.io/badge/Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=white" alt="Pydantic" />
     </td>
     <!-- 2. FULL-STACK & MICROSERVICES -->
     <td valign="top" width="50%">
@@ -83,6 +90,8 @@ Turn AI research into practical, scalable, and impactful software solutions.
       <br/><br/>
       <img src="https://img.shields.io/badge/PHP_Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel" />
       <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white" alt="Tailwind" />
+      <img src="https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white" alt="Three.js" />
+      <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
       <img src="https://img.shields.io/badge/Odoo_16%2F17-875A7B?style=flat-square&logo=odoo&logoColor=white" alt="Odoo" />
     </td>
   </tr>
@@ -91,6 +100,7 @@ Turn AI research into practical, scalable, and impactful software solutions.
     <td valign="top" width="50%">
       <h4>⚡ Data Engineering</h4>
       <img src="https://img.shields.io/badge/Apache_Airflow-017CEB?style=flat-square&logo=apache-airflow&logoColor=white" alt="Airflow" />
+      <img src="https://img.shields.io/badge/Celery-37814A?style=flat-square&logo=celery&logoColor=white" alt="Celery" />
       <img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" alt="Power BI" />
       <img src="https://img.shields.io/badge/MinIO-C72C48?style=flat-square&logo=minio&logoColor=white" alt="MinIO" />
       <img src="https://img.shields.io/badge/Medallion_Architecture-00599C?style=flat-square&logo=databricks&logoColor=white" alt="Medallion" />
@@ -110,15 +120,21 @@ Turn AI research into practical, scalable, and impactful software solutions.
       <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
       <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis" />
       <br/><br/>
+      <img src="https://img.shields.io/badge/pgvector-336791?style=flat-square&logo=postgresql&logoColor=white" alt="pgvector" />
       <img src="https://img.shields.io/badge/Qdrant-DC2626?style=flat-square&logo=database&logoColor=white" alt="Qdrant" />
       <img src="https://img.shields.io/badge/FAISS-00c8ff?style=flat-square&logo=database&logoColor=black" alt="FAISS" />
       <img src="https://img.shields.io/badge/ChromaDB-38bdf8?style=flat-square&logo=database&logoColor=white" alt="ChromaDB" />
       <img src="https://img.shields.io/badge/Elasticsearch-005571?style=flat-square&logo=elasticsearch&logoColor=white" alt="Elasticsearch" />
       <br/><br/>
       <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+      <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white" alt="Kubernetes" />
+      <img src="https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white" alt="Terraform" />
+      <img src="https://img.shields.io/badge/ArgoCD-EF7B4D?style=flat-square&logo=argo&logoColor=white" alt="ArgoCD" />
+      <img src="https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white" alt="Grafana" />
       <img src="https://img.shields.io/badge/ELK_Stack-005571?style=flat-square&logo=elastic&logoColor=white" alt="ELK" />
       <img src="https://img.shields.io/badge/Microsoft_Azure-0089D6?style=flat-square&logo=microsoft-azure&logoColor=white" alt="Azure" />
       <img src="https://img.shields.io/badge/CI%2FCD_GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="CI/CD" />
+      <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="n8n" />
       <img src="https://img.shields.io/badge/Linux_Bash-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" />
     </td>
   </tr>
@@ -127,6 +143,28 @@ Turn AI research into practical, scalable, and impactful software solutions.
 ---
 
 ## 📁 Featured Projects
+
+### 🔍 [VeriDoc AI](https://github.com/Moaad-Daoudi/VeriDoc-AI)
+**AI Engineer | Multi-Agent Systems | Hybrid RAG**
+
+- Designed a multi-agent AI platform with LangGraph to automate supplier invoice auditing by scanning (OCR) and comparing invoices, purchase orders, delivery receipts, and contracts, with conversational case analysis.
+- Built an automated document processing and Hybrid RAG search pipeline (FastAPI, Celery, Redis, MinIO, OCR, pgvector) with AI-based reranking, rule-based financial validation (Decimal, Pydantic), and sensitive-data protection.
+- Developed a human-in-the-loop web application in React 19, TypeScript, Tailwind CSS, and Three.js with role-based access control (RBAC) and immutable audit logs.
+
+**Tech Stack:** Python, FastAPI, LangGraph, Hybrid RAG, LoRA, LLM, OCR, PostgreSQL, pgvector, Celery, Redis, MinIO, React 19, Three.js
+
+---
+
+### ⏱️ [ChronosML](https://github.com/Moaad-Daoudi/chronosml)
+**MLOps & Data Engineer | Real-Time Fraud Detection & Predictive Scaling**
+
+- Built a real-time fraud detection and MLOps platform streaming transactions through Redpanda (Kafka-compatible) to an XGBoost inference API and PostgreSQL.
+- Automated the ML lifecycle with DVC dataset versioning, MLflow experiment tracking & model registry, Evidently AI drift detection, and Prefect retraining pipelines.
+- Implemented 5-minute-ahead load forecasting with KEDA predictive autoscaling on Kubernetes, GitOps canary delivery (ArgoCD, Argo Rollouts, Terraform), and VictoriaMetrics/Grafana observability.
+
+**Tech Stack:** Python, FastAPI, XGBoost, MLflow, DVC, Evidently AI, Prefect, Redpanda, PostgreSQL, Docker, Kubernetes, Terraform, ArgoCD, Grafana
+
+---
 
 ### 🛡️ [AtlasLegalAI](https://github.com/Moaad-Daoudi/atlas-legal-ai)
 **AI Engineer | RAG | NLP | LLM**

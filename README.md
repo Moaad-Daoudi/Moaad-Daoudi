@@ -157,7 +157,7 @@ Turn AI research into practical, scalable, and impactful software solutions.
 
 ---
 
-### ⏱️ [ChronosML](https://github.com/Moaad-Daoudi/chronosml) — Design and Deployment of a Real-Time Banking Fraud Detection Platform Based on a Microservices Architecture Integrating DevSecOps, MLOps, and AIOps
+### ⏱️ [ChronosML](https://github.com/Moaad-Daoudi/chronosml) — Real-Time Banking Fraud Detection Platform on Microservices Integrating DevSecOps, MLOps & AIOps
 **MLOps & Data Engineer | Real-Time Fraud Detection & Predictive Scaling**
 
 - Built a real-time fraud detection and MLOps platform streaming transactions through Redpanda (Kafka-compatible) to an XGBoost inference API and PostgreSQL.
@@ -168,7 +168,7 @@ Turn AI research into practical, scalable, and impactful software solutions.
 
 ---
 
-### 🛡️ [AtlasLegalAI](https://github.com/Moaad-Daoudi/atlas-legal-ai) — Design and Development of a Bilingual (French/Arabic) Legal AI Assistant for Moroccan Law Combining Hybrid RAG and LLM Fine-Tuning
+### 🛡️ [AtlasLegalAI](https://github.com/Moaad-Daoudi/atlas-legal-ai) — Bilingual (FR/AR) Moroccan Law Assistant Powered by Hybrid RAG & LLM Fine-Tuning
 **AI Engineer | RAG | NLP | LLM**
 
 - Fine-tuned Qwen2.5-3B using PEFT/QLoRA on 1,100+ curated Moroccan legal QA pairs.
@@ -179,7 +179,7 @@ Turn AI research into practical, scalable, and impactful software solutions.
 
 ---
 
-### 📊 [Job Intelligent](https://github.com/Moaad-Daoudi/job-intelligent) — Design and Implementation of an End-to-End Medallion Data Lakehouse and NLP Candidate-Job Matching Platform
+### 📊 [Job Intelligent](https://github.com/Moaad-Daoudi/job-intelligent) — End-to-End Medallion Data Lakehouse & NLP Candidate-Job Matching Engine
 **Data Engineer | AI Engineer**
 
 - Built automated web scraping pipelines for collecting job market data.
@@ -191,7 +191,7 @@ Turn AI research into practical, scalable, and impactful software solutions.
 
 ---
 
-### ⚡ [AI-SIEM Platform](https://github.com/Moaad-Daoudi/ai-log-anomaly-detector) — Design and Deployment of a Real-Time Log Monitoring and Unsupervised Anomaly Detection Platform
+### ⚡ [AI-SIEM Platform](https://github.com/Moaad-Daoudi/ai-log-anomaly-detector) — Real-Time Log Monitoring & Unsupervised Web Anomaly Detection Engine
 **AI Security Engineer**
 
 - Developed a real-time log monitoring and anomaly detection platform.
@@ -203,7 +203,7 @@ Turn AI research into practical, scalable, and impactful software solutions.
 
 ---
 
-### 🏥 [MediConsult](https://github.com/Moaad-Daoudi/consultation-Med) — Design and Development of a Full-Stack Medical Consultation and Patient Management Platform
+### 🏥 [MediConsult](https://github.com/Moaad-Daoudi/consultation-Med) — Full-Stack Medical Consultation, Appointment Scheduling & Patient Management System
 **Full-Stack Engineer**
 
 - Built a healthcare consultation platform with role-based access control.
@@ -214,7 +214,7 @@ Turn AI research into practical, scalable, and impactful software solutions.
 
 ---
 
-### 🛒 [Marketplace Platform (Odoo Enterprise)](https://github.com/Moaad-Daoudi/e-commerce_odoo) — Design and Development of a Multi-Vendor E-Commerce ERP Platform on Odoo Enterprise
+### 🛒 [Marketplace Platform (Odoo Enterprise)](https://github.com/Moaad-Daoudi/e-commerce_odoo) — Multi-Vendor E-Commerce ERP & Automated Payouts Suite on Odoo Enterprise
 
 **Python Backend Engineer | ERP Developer**
 

@@ -1,7 +1,9 @@
-<h1 align="center">Hi, I'm Moaad Daoudi 👋</h1>
-
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=22&duration=3000&pause=1000&color=58a6ff&center=true&vCenter=true&width=600&lines=AI+Engineer;Problem+Solver;Full-Stack+Developer;Building+End-to-End+AI+Solutions" alt="Typing SVG" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/signature-calligraphy-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/signature-calligraphy-light.svg" />
+    <img alt="Moaad Daoudi — AI & Data Engineering, Multi-Agent Systems, Hybrid RAG" src="assets/signature-calligraphy-dark.svg" width="100%" />
+  </picture>
 </p>
 
 <p align="center">
@@ -144,7 +146,7 @@ Turn AI research into practical, scalable, and impactful software solutions.
 
 ## 📁 Featured Projects
 
-### 🔍 [VeriDoc AI](https://github.com/Moaad-Daoudi/VeriDoc-AI)
+### 🔍 [VeriDoc AI](https://github.com/Moaad-Daoudi/VeriDoc-AI) — Design and Development of a Sovereign Multi-Agent Financial Audit & Contract Intelligence Platform
 **AI Engineer | Multi-Agent Systems | Hybrid RAG**
 
 - Designed a multi-agent AI platform with LangGraph to automate supplier invoice auditing by scanning (OCR) and comparing invoices, purchase orders, delivery receipts, and contracts, with conversational case analysis.
@@ -155,7 +157,7 @@ Turn AI research into practical, scalable, and impactful software solutions.
 
 ---
 
-### ⏱️ [ChronosML](https://github.com/Moaad-Daoudi/chronosml)
+### ⏱️ [ChronosML](https://github.com/Moaad-Daoudi/chronosml) — Design and Deployment of a Real-Time Banking Fraud Detection Platform Based on a Microservices Architecture Integrating DevSecOps, MLOps, and AIOps
 **MLOps & Data Engineer | Real-Time Fraud Detection & Predictive Scaling**
 
 - Built a real-time fraud detection and MLOps platform streaming transactions through Redpanda (Kafka-compatible) to an XGBoost inference API and PostgreSQL.
@@ -166,7 +168,7 @@ Turn AI research into practical, scalable, and impactful software solutions.
 
 ---
 
-### 🛡️ [AtlasLegalAI](https://github.com/Moaad-Daoudi/atlas-legal-ai)
+### 🛡️ [AtlasLegalAI](https://github.com/Moaad-Daoudi/atlas-legal-ai) — Design and Development of a Bilingual (French/Arabic) Legal AI Assistant for Moroccan Law Combining Hybrid RAG and LLM Fine-Tuning
 **AI Engineer | RAG | NLP | LLM**
 
 - Fine-tuned Qwen2.5-3B using PEFT/QLoRA on 1,100+ curated Moroccan legal QA pairs.
@@ -177,7 +179,7 @@ Turn AI research into practical, scalable, and impactful software solutions.
 
 ---
 
-### 📊 [Job Intelligent](https://github.com/Moaad-Daoudi/job-intelligent)
+### 📊 [Job Intelligent](https://github.com/Moaad-Daoudi/job-intelligent) — Design and Implementation of an End-to-End Medallion Data Lakehouse and NLP Candidate-Job Matching Platform
 **Data Engineer | AI Engineer**
 
 - Built automated web scraping pipelines for collecting job market data.
@@ -189,7 +191,7 @@ Turn AI research into practical, scalable, and impactful software solutions.
 
 ---
 
-### ⚡ [AI-SIEM Platform](https://github.com/Moaad-Daoudi/ai-log-anomaly-detector)
+### ⚡ [AI-SIEM Platform](https://github.com/Moaad-Daoudi/ai-log-anomaly-detector) — Design and Deployment of a Real-Time Log Monitoring and Unsupervised Anomaly Detection Platform
 **AI Security Engineer**
 
 - Developed a real-time log monitoring and anomaly detection platform.
@@ -201,7 +203,7 @@ Turn AI research into practical, scalable, and impactful software solutions.
 
 ---
 
-### 🏥 [MediConsult](https://github.com/Moaad-Daoudi/consultation-Med)
+### 🏥 [MediConsult](https://github.com/Moaad-Daoudi/consultation-Med) — Design and Development of a Full-Stack Medical Consultation and Patient Management Platform
 **Full-Stack Engineer**
 
 - Built a healthcare consultation platform with role-based access control.
@@ -212,7 +214,7 @@ Turn AI research into practical, scalable, and impactful software solutions.
 
 ---
 
-### 🛒 [Marketplace Platform (Odoo Enterprise)](https://github.com/Moaad-Daoudi/e-commerce_odoo)
+### 🛒 [Marketplace Platform (Odoo Enterprise)](https://github.com/Moaad-Daoudi/e-commerce_odoo) — Design and Development of a Multi-Vendor E-Commerce ERP Platform on Odoo Enterprise
 
 **Python Backend Engineer | ERP Developer**
 

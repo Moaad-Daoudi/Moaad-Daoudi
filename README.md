@@ -2,7 +2,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/signature-calligraphy-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="assets/signature-calligraphy-light.svg" />
-    <img alt="Moaad Daoudi — AI & Data Engineering, Multi-Agent Systems, Hybrid RAG" src="assets/signature-calligraphy-dark.svg" width="100%" />
+    <img alt="Moaad Daoudi — AI / ML Engineer, Data Science, Multi-Agent Systems" src="assets/signature-calligraphy-dark.svg" width="100%" />
   </picture>
 </p>
 

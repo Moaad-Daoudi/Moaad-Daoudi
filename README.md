@@ -1,8 +1,8 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/signature-calligraphy-dark.svg?v=2" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/signature-calligraphy-light.svg?v=2" />
-    <img alt="Moaad Daoudi — AI / ML Engineer, Data Science, Multi-Agent Systems" src="assets/signature-calligraphy-dark.svg?v=2" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="assets/signature-v2-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/signature-v2-light.svg" />
+    <img alt="Moaad Daoudi — AI / ML Engineer, Data Science, Multi-Agent Systems" src="assets/signature-v2-dark.svg" width="100%" />
   </picture>
 </p>
 
